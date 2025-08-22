@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system; }
+header { padding: 8px 12px; border-bottom: 1px solid #ddd; display:flex; align-items:center; gap:16px; }
+header h1 { font-size: 18px; margin: 0 12px 0 0; }
+.controls { display:flex; gap: 8px; align-items:center; flex-wrap: wrap; }
+
+#viewer { position: relative; width: 100%; height: calc(100vh - 64px); overflow: auto; background: #111; display:flex; justify-content:center; align-items:flex-start; }
+#pageImg { max-width: 100%; height: auto; user-select: none; pointer-events: none; margin: 16px auto; display:block; }
+#overlay { position: absolute; top: 0; left: 0; pointer-events: none; }
+
+.word-box { position: absolute; border: 1px dashed rgba(0,255,0,0.35); pointer-events: auto; }
+.word-box.hidden { display: none; }
+.word-box.highlight { outline: 2px solid yellow; }
+.word-box.selected { outline: 2px solid #09f; background: rgba(0,136,255,0.08); }
+
+#popover { position: fixed; background: #fff; color: #111; border: 1px solid #333; padding: 8px 10px; border-radius: 8px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); max-width: 300px; z-index: 9999; }
+#popover.hidden { display: none; }
+#popover .orig { font-weight: 600; }
+#popover .trans { margin-top: 4px; }

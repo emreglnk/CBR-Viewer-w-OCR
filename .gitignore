@@ -1,0 +1,25 @@
+# Python venv
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor/OS junk
+.DS_Store
+Thumbs.db
+
+# App data
+/data/books/
+/data/*.rev.json
+/data/*.bak
+
+# Archives & large assets
+*.cbz
+*.cbr
+*.zip
+*.rar
+
+# Logs
+logs/
+*.log
